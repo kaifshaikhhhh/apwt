@@ -10,6 +10,7 @@
     paper: https://openreview.net/forum?id=TIAqMV9Kzf
     website:
     github: https://github.com/sprintml/PrivacyAuditPrefLLM
+    blog: https://sprintml.com/blog/2026-11-30-membership-privacy-preference-post-training/
     slides:
     recording:
   bibtex: |
@@ -29,6 +30,7 @@
     paper: https://arxiv.org/abs/2607.22928
     website: https://design-theater.vercel.app/
     github: https://github.com/kashifimteyaza/design-theater.io
+    blog:
     slides:
     recording:
   bibtex: |
@@ -53,6 +55,7 @@
     paper: https://openreview.net/forum?id=9Q5YHXfxId
     website:
     github:
+    blog:
     slides:
     recording:
   bibtex: |
@@ -72,6 +75,7 @@
     paper: https://openreview.net/forum?id=YsTotIsCys
     website:
     github: https://github.com/sprintml/finetuning_var_dp
+    blog:
     slides:
     recording:
   bibtex: |
