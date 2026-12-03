@@ -4,6 +4,11 @@
 
 .pub {
   margin-bottom: 1em;
+
+  /* Own name, bolded with **...** in _data/publications.yml */
+  > strong {
+    color: #9b2c3a;
+  }
 }
 
 .pub-buttons {
