@@ -2,11 +2,55 @@
    Publication list buttons (_includes/publication-list.html)
    ========================================================================== */
 
-.pub {
-  margin-bottom: 1em;
+.page__content .pub-cards {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+}
+
+.page__content .pub {
+  margin: 0 0 1em;
+  padding: 1em 1.2em;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 10px;
+  background: $background-color;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.pub-head {
+  line-height: 1.4;
+}
+
+.pub-title {
+  margin-right: 0.3em;
+}
+
+.pub-badge {
+  display: inline-block;
+  padding: 0.1em 0.55em;
+  border-radius: 4px;
+  background: $gray;
+  color: #fff;
+  font-size: $type-size-6;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  vertical-align: 0.1em;
+
+  &--neurips { background: #6b3fa0; }
+  &--iclr    { background: #f7c600; color: #2b2100; }
+  &--aies,
+  &--aaai    { background: #1f1f1f; }
+  &--icml    { background: #1f5fa8; }
+}
+
+.pub-authors {
+  margin-top: 0.3em;
+  font-size: $type-size-5;
+  color: $text-color;
 
   /* Own name, bolded with **...** in _data/publications.yml */
-  > strong {
+  strong {
     color: #9b2c3a;
   }
 }

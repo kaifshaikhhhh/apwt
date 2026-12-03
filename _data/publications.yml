@@ -1,5 +1,7 @@
 # Publications shown on the homepage (English and German render from this one file).
 # A button appears only when its link is filled in; leave a field empty to hide it.
+# badge: short venue label shown in the coloured tag, e.g. "NeurIPS 2026" or "ICML 2025 Workshop".
+#        The colour comes from the first word (NeurIPS, ICLR, ICML, AIES, AAAI).
 # year: groups entries under a year heading (list entries newest first).
 # bibtex: paste the entry under "bibtex: |" (indented) to enable the Cite button.
 
@@ -7,6 +9,7 @@
   authors: "Lorenzo Rossi, **Kaif Shaikh**, Franziska Boenisch, Adam Dziedzic"
   title: "Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training"
   venue: "The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS) Evaluations and Datasets Track 2026"
+  badge: "NeurIPS 2026"
   year: 2026
   links:
     paper: https://openreview.net/forum?id=TIAqMV9Kzf
@@ -28,6 +31,7 @@
   authors: "Kashif Imteyaz, Kaif Imteyaz, Nakul Rajpal, **Kaif Shaikh**, Michael Muller, Saiph Savage"
   title: "Design Theater: Evaluating the Gap Between User-Facing Design Reasoning and Implementation in Generative UI Tools"
   venue: "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES) 2026"
+  badge: "AIES 2026"
   year: 2026
   links:
     paper: https://arxiv.org/abs/2607.22928
@@ -54,6 +58,7 @@
   authors: "Lorenzo Rossi, **Kaif Shaikh**, Franziska Boenisch, Adam Dziedzic"
   title: "Auditing Preference-Based Post-Training of LLMs via Strong Membership Inference Attacks"
   venue: "3rd Workshop on Navigating and Addressing Data Problems for Foundation Models -- ICLR 2026"
+  badge: "ICLR 2026 Workshop"
   year: 2026
   links:
     paper: https://openreview.net/forum?id=9Q5YHXfxId
@@ -75,6 +80,7 @@
   authors: "**Kaif Shaikh**, Antoni Kowalczuk, Franziska Boenisch, Adam Dziedzic"
   title: "Implementing Adaptations for Vision AutoRegressive Model"
   venue: "Proceedings of the DIG-BUGS: Data in Generative Models Workshop --- ICML 2025"
+  badge: "ICML 2025 Workshop"
   year: 2025
   links:
     paper: https://openreview.net/forum?id=YsTotIsCys

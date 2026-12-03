@@ -1,9 +1,7 @@
 {%- if page.lang == 'de' -%}
-  {%- assign in_label = 'In:' -%}
   {%- assign t_website = 'Webseite' -%}{%- assign t_slides = 'Folien' -%}{%- assign t_recording = 'Aufzeichnung' -%}
   {%- assign t_cite = 'Zitieren' -%}{%- assign t_copy = 'Kopieren' -%}{%- assign t_copied = 'Kopiert!' -%}
 {%- else -%}
-  {%- assign in_label = 'In' -%}
   {%- assign t_website = 'Website' -%}{%- assign t_slides = 'Slides' -%}{%- assign t_recording = 'Recording' -%}
   {%- assign t_cite = 'Cite' -%}{%- assign t_copy = 'Copy' -%}{%- assign t_copied = 'Copied!' -%}
 {%- endif -%}
@@ -11,11 +9,13 @@
 {%- assign pub_years = site.data.publications | group_by: 'year' -%}
 {%- for group in pub_years %}
 <h3 class="pub-year">{{ group.name }}</h3>
-<ul>
+<ul class="pub-cards">
 {%- for pub in group.items -%}
 {%- assign l = pub.links -%}
+{%- assign venue_key = pub.badge | split: ' ' | first | downcase -%}
 <li class="pub">
-{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}. <em>{{ pub.title }}</em>. {{ in_label }} <em>{{ pub.venue | markdownify | remove: '<p>' | remove: '</p>' | strip }}</em>.
+<div class="pub-head"><strong class="pub-title">{{ pub.title }}</strong>{% if pub.badge %} <span class="pub-badge pub-badge--{{ venue_key }}" title="{{ pub.venue | strip_html | escape }}">{{ pub.badge }}</span>{% endif %}</div>
+<div class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
 {%- if l.paper or l.website or l.github or l.blog or l.slides or l.recording or pub.bibtex %}
 <div class="pub-buttons">
 {%- if l.paper %}<a class="pub-btn" href="{{ l.paper }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i>Paper</a>{% endif -%}
